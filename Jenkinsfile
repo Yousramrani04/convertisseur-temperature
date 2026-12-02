@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE     = 'TON_IDENTIFIANT/convertisseur-temperature'
+        IMAGE     = 'yousrael/convertisseur-temperature'
         CONTAINER = "test-convertisseur-${BUILD_NUMBER}"
     }
 
